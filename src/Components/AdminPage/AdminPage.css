@@ -1,0 +1,159 @@
+.admin {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+
+  h1 {
+    color: #ff7822;
+    margin-bottom: 30px;
+  }
+
+  h2 {
+    color: #ff7822;
+    margin-top: 30px;
+  }
+
+  table.listAcc {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+
+    th,
+    td {
+      border: 1px solid #ddd;
+      padding: 8px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #ff7822;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+
+    tr:hover {
+      background-color: #ddd;
+    }
+
+    select {
+      padding: 5px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+    }
+  }
+}
+
+button {
+  background-color: #ff7822;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+button:hover {
+  background-color: #e56b1f;
+}
+
+form {
+  margin-top: 20px;
+
+  input[type="text"],
+  input[type="password"],
+  select {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+  }
+
+  button {
+    width: 100%;
+    background-color: #ff7822;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background-color: #e56b1f;
+  }
+
+  .input-group {
+    position: relative;
+
+    input[type="password"],
+    input[type="text"] {
+      padding-right: 40px;
+    }
+
+    .toggle-password-visibility {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      cursor: pointer;
+      color: #555;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .admin {
+    padding: 10px;
+  }
+
+  table.listAcc {
+    font-size: 12px;
+  }
+
+  th,
+  td {
+    padding: 6px;
+  }
+
+  .toggle-password-visibility {
+    right: 5px;
+  }
+
+  form {
+    margin-top: 10px;
+  }
+
+  input[type="text"],
+  input[type="password"],
+  select {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  button {
+    padding: 10px 15px;
+    font-size: 14px;
+  }
+}
+
+.adminManagement {
+  margin-top: 30px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+  background-color: #ff7822;
+  padding: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+}
